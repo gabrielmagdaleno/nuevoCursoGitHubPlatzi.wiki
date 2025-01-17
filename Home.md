@@ -2,7 +2,7 @@
 
 Aquí podrás en encontrar todas las secciones para poder implementar tu proyecto de manera, rápida y simple.
 
-## Índice de navegación 
+## Indice de navegación 
 
 [Explicación del Proyecto](/proyecto.md)
 
